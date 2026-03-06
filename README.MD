@@ -86,8 +86,3 @@ Bot: Refunds are processed within 5-7 business days.
 * Basic helpdesk chatbot
 * Learning project for Python beginners
 
-
-
-## ⭐ Contributing
-
-Contribut
